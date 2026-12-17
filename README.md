@@ -22,7 +22,6 @@ SowSmart is a climate-risk dashboard for agricultural lenders, built for the **S
 - **Suyana challenge representatives** — [Fernando Yu](https://www.linkedin.com/in/fernandoyu/) and Justin Muñoz.
 - **Event** — [MIT Energy & Climate Hack 2026](https://www.mitenergyhack.org/).
 
-Credits follow the team’s challenge plan and pitch deck.
 
 ## 🗺️ What we built
 
